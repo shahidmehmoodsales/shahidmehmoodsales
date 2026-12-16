@@ -1,1013 +1,509 @@
 
-<!-- ==========================================================
- SHAHID MEHMOOD | INTERNATIONAL B2B SALES PORTFOLIO
- Premium GitHub README Design
-=========================================================== -->
+<!-- =========================================
+     SHAHID MEHMOOD | GITHUB PROFILE README
+     Compact portfolio layout
+     Sidebar: 180px | Main content: 650px
+========================================== -->
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:020617,25:071B3A,55:0D47A1,80:123E78,100:020617&text=SHAHID%20MEHMOOD&fontSize=55&fontColor=FFFFFF&fontAlignY=37&desc=HEAD%20OF%20SALES%20%7C%20BUSINESS%20DEVELOPMENT&descSize=17&descAlignY=57&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=2500&pause=700&color=57B8FF&center=true&vCenter=true&width=900&lines=B2B+SALES+%26+BUSINESS+DEVELOPMENT;LEAD+GENERATION+%26+SALES+STRATEGY;CONNECTING+BUSINESSES+WITH+THE+RIGHT+BUYERS;BUILDING+STRONGER+SALES+PIPELINES" />
-
-<br/>
-
-<a href="https://www.linkedin.com/in/shahidmehmood-sales/">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/shahidmehmoodsales">
-<img src="https://img.shields.io/badge/GITHUB_PORTFOLIO-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/EXPERIENCE-3%2B_YEARS-102A56?style=flat-square"/>
-<img src="https://img.shields.io/badge/FOCUS-INTERNATIONAL_B2B-102A56?style=flat-square"/>
-<img src="https://img.shields.io/badge/SPECIALITY-BUSINESS_GROWTH-102A56?style=flat-square"/>
-<img src="https://img.shields.io/badge/APPROACH-RESEARCH_FIRST-102A56?style=flat-square"/>
-
+  <img width="830" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:071426,50:12365A,100:087E8B&text=SHAHID%20MEHMOOD&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=B2B%20SALES%20%7C%20BUSINESS%20DEVELOPMENT&descAlignY=63&animation=twinkling" />
 </div>
-
----
 
 <div align="center">
-
-### BUILD BETTER SALES SYSTEMS. CREATE BETTER BUSINESS OPPORTUNITIES.
-
-**I help IT companies, SaaS businesses and growing startups identify the right buyers, build meaningful sales conversations and improve their business development processes.**
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2400&pause=700&color=16C7D9&center=true&vCenter=true&width=580&lines=Finding+the+right+business+buyers;Building+qualified+prospect+pipelines;Creating+personalized+sales+conversations;Supporting+consistent+business+development" />
 </div>
 
-<br/>
+<table width="830" align="center" border="0" cellpadding="12" cellspacing="0">
+<tr>
 
-<div align="center">
+<!-- LEFT SIDEBAR -->
+<td width="180" valign="top">
 
-<a href="#about-me">ABOUT ME</a> &nbsp; ◆ &nbsp;
-<a href="#industries">INDUSTRIES</a> &nbsp; ◆ &nbsp;
-<a href="#services">SERVICES</a> &nbsp; ◆ &nbsp;
-<a href="#business-impact">BUSINESS IMPACT</a> &nbsp; ◆ &nbsp;
-<a href="#sales-funnel">SALES FUNNEL</a> &nbsp; ◆ &nbsp;
-<a href="#tools">TOOLS</a> &nbsp; ◆ &nbsp;
-<a href="#contact">CONTACT</a>
+<h3 align="center">SHAHID</h3>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/HEAD%20OF%20SALES-0B2942?style=for-the-badge&labelColor=0B2942" />
+</p>
 
----
+<p align="center">
+  <b>B2B Sales & Business Development</b>
+</p>
 
-<a id="about-me"></a>
+<hr/>
 
-<div align="center">
+<p align="center"><b>PROFILE</b></p>
 
-<sub>01 / PROFESSIONAL PROFILE</sub>
+<p align="center">
+  <a href="#overview">Overview</a><br/>
+  <a href="#services">Services</a><br/>
+  <a href="#industries">Industries</a><br/>
+  <a href="#workflow">Workflow</a><br/>
+  <a href="#tools">Tools</a><br/>
+  <a href="#projects">Projects</a><br/>
+  <a href="#contact">Contact</a>
+</p>
 
-# ABOUT ME
+<hr/>
 
-### Business Development With a Business-First Mindset
+<p align="center"><b>EXPERIENCE</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/3%2B%20Years-Experience-12365A?style=flat-square" />
+</p>
 
-</div>
+<p align="center"><b>MARKETS</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/USA-0B2942?style=flat-square" /><br/>
+  <img src="https://img.shields.io/badge/UK-0B2942?style=flat-square" /><br/>
+  <img src="https://img.shields.io/badge/Canada-0B2942?style=flat-square" /><br/>
+  <img src="https://img.shields.io/badge/Australia-0B2942?style=flat-square" /><br/>
+  <img src="https://img.shields.io/badge/Europe-0B2942?style=flat-square" />
+</p>
 
-I am **Shahid Mehmood**, a B2B Sales and Business Development professional with 3+ years of experience in lead generation and sales development.
+<hr/>
 
-I work with IT services companies, software development businesses, B2B SaaS companies and growing startups that want to improve how they find potential customers, reach decision-makers and manage sales opportunities.
+<p align="center"><b>CONNECT</b></p>
 
-My work is not limited to collecting contact details or sending generic messages.
+<p align="center">
+  <a href="https://www.linkedin.com/in/shahidmehmood-sales/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-I focus on understanding the business, its services, target market and ideal customers before developing an outreach approach.
+<p align="center">
+  <a href="mailto:shahidmehmoodsales@gmail.com">
+    <img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-I understand that a company can have talented developers, a strong product and excellent delivery capabilities but still struggle to reach the right international buyers.
+<p align="center">
+  <a href="https://github.com/shahidmehmoodsales">
+    <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-A SaaS company may struggle to communicate its product value. A software agency may have delivery capacity but lack a consistent prospecting process. A startup may need to understand its market before investing in customer acquisition.
+</td>
 
-These challenges require more than sending messages. They require research, planning, communication, follow-up and measurement.
+<!-- RIGHT MAIN CONTENT -->
+<td width="650" valign="top">
 
-### MY PROFESSIONAL APPROACH
+<a id="overview"></a>
+<h2>01 / BUILDING BETTER SALES PIPELINES</h2>
 
-| Principle | How I apply it |
-|:---|:---|
-| Business understanding | Understand the company's service and business model |
-| Market research | Identify relevant industries and potential buyers |
-| Targeting | Build an ideal customer profile |
-| Personalization | Create communication around buyer needs |
-| Consistency | Maintain organized outreach and follow-ups |
-| Measurement | Track activity and sales performance |
-| Improvement | Identify bottlenecks and refine the process |
+<p>
+I am <b>Shahid Mehmood</b>, a B2B Sales and Business Development professional with 3+ years of experience in lead generation and business development.
+</p>
 
-> My belief: Better sales development starts with understanding the buyer, not simply increasing the number of messages.
+<p>
+I help IT companies, SaaS businesses, startups, and software agencies identify potential buyers, reach decision-makers, generate relevant sales conversations, and manage their sales pipelines.
+</p>
 
----
+<table width="100%" border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td bgcolor="#102D46" align="center">
+  <h3>RESEARCH FIRST. OUTREACH SECOND.</h3>
+  <p>Right audience. Relevant message. Structured follow-up.</p>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shahidmehmood-sales/">
+    <img src="https://img.shields.io/badge/LET'S%20CONNECT-087E8B?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:shahidmehmoodsales@gmail.com">
+    <img src="https://img.shields.io/badge/CONTACT%20ME-12365A?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<hr/>
+
+<h2>02 / BUSINESS PROBLEMS I HELP ADDRESS</h2>
+
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+<tr>
+<td width="50%" valign="top">
+  <h3>01. Unqualified Leads</h3>
+  <p>Businesses contact prospects who are not the right fit.</p>
+  <b>My approach:</b>
+  <p>ICP research and targeted prospect identification.</p>
+</td>
+<td width="50%" valign="top">
+  <h3>02. Low Response Rates</h3>
+  <p>Generic messages fail to start meaningful conversations.</p>
+  <b>My approach:</b>
+  <p>Personalized LinkedIn and email outreach.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3>03. Inconsistent Follow-ups</h3>
+  <p>Potential opportunities get lost without a clear process.</p>
+  <b>My approach:</b>
+  <p>Structured follow-up and CRM tracking.</p>
+</td>
+<td width="50%" valign="top">
+  <h3>04. Limited Sales Capacity</h3>
+  <p>Founders and teams struggle to manage prospecting consistently.</p>
+  <b>My approach:</b>
+  <p>Dedicated business development support.</p>
+</td>
+</tr>
+</table>
+
+<hr/>
 
 <a id="industries"></a>
+<h2>03 / WHO I WORK WITH</h2>
 
-<div align="center">
-
-<sub>02 / INDUSTRY SPECIALIZATION</sub>
-
-# INDUSTRIES I SUPPORT
-
-**Different industries require different buyers, sales cycles and communication strategies.**
-
-</div>
-
-<table>
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
 <tr>
 <td width="50%" valign="top">
-
-### 01. IT SERVICES & SOFTWARE
-
-Helping software businesses reach companies looking for:
-
-- Custom software development
-- Web and mobile applications
-- Dedicated developers
-- Staff augmentation
-- Software maintenance
-- IT consulting
-
+  <h3>IT Services</h3>
+  <p>Software development companies and IT service providers.</p>
 </td>
 <td width="50%" valign="top">
-
-### 02. B2B SAAS
-
-Supporting SaaS businesses with:
-
-- Ideal customer research
-- Target account identification
-- Buyer-focused messaging
-- Decision-maker outreach
-- Lead qualification
-- Sales meeting development
-
+  <h3>SaaS Companies</h3>
+  <p>B2B software businesses looking for relevant buyers.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 03. STARTUPS & SCALE-UPS
-
-Supporting growing businesses with:
-
-- Market research
-- Customer discovery
-- Prospect identification
-- Market testing
-- Sales development
-- Business growth support
-
+  <h3>Technology Startups</h3>
+  <p>Early-stage businesses building their customer pipeline.</p>
 </td>
 <td width="50%" valign="top">
-
-### 04. TECHNOLOGY & CONSULTING
-
-Business development for:
-
-- AI solutions
-- Cloud services
-- Digital transformation
-- IT consulting
-- Technology implementation
-- Enterprise software
-
+  <h3>Software Agencies</h3>
+  <p>Development agencies seeking new business opportunities.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 05. DIGITAL BUSINESSES
-
-Supporting businesses with:
-
-- Digital services
-- Online business solutions
-- Technology partnerships
-- B2B customer acquisition
-- Partnership development
-
+  <h3>Staff Augmentation</h3>
+  <p>Companies offering remote developers and engineering teams.</p>
 </td>
 <td width="50%" valign="top">
-
-### 06. STAFF AUGMENTATION
-
-Helping staffing providers reach companies looking for:
-
-- Remote developers
-- Dedicated technical teams
-- Contract engineers
-- Additional development capacity
-- Technical recruitment support
-
+  <h3>AI & Technology</h3>
+  <p>Businesses offering AI products, automation, and technical solutions.</p>
 </td>
 </tr>
 </table>
 
-<div align="center">
+<p><b>Typical decision-makers:</b> Founders, CEOs, CTOs, COOs, Heads of Sales, Business Development Leaders, and HR/Talent Managers.</p>
 
-**PRIMARY MARKETS**
-
-UNITED STATES · UNITED KINGDOM · INTERNATIONAL B2B MARKETS
-
-</div>
-
----
+<hr/>
 
 <a id="services"></a>
+<h2>04 / SERVICES & SOLUTIONS</h2>
 
-<div align="center">
-
-<sub>03 / SERVICE PORTFOLIO</sub>
-
-# SERVICES & SOLUTIONS
-
-### Practical Sales Support. Measurable Business Objectives.
-
-</div>
-
-<table>
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
 <tr>
 <td width="50%" valign="top">
-
-### 01 / B2B LEAD GENERATION
-
-**Problem:** Your team spends time searching for prospects without a clear targeting process.
-
-**What I deliver:**
-- ICP development
-- Company research
-- Decision-maker identification
-- Prospect list building
-- Contact research
-
-**Business benefit:** Better prospect relevance and more focused prospecting.
-
-**Measure:** Qualified prospects, ICP fit and data accuracy.
-
+  <h3>01. B2B Lead Generation</h3>
+  <p>Identify target companies, research decision-makers, and build relevant prospect lists.</p>
+  <p><b>Deliverable:</b> Organized prospect database.</p>
 </td>
 <td width="50%" valign="top">
-
-### 02 / LINKEDIN OUTREACH
-
-**Problem:** Generic messages fail to create meaningful conversations.
-
-**What I deliver:**
-- Decision-maker research
-- Personalized connection requests
-- Relevant opening messages
-- Follow-up sequences
-- Conversation management
-
-**Business benefit:** More relevant conversations and better engagement.
-
-**Measure:** Acceptance rate, reply rate and positive responses.
-
+  <h3>02. LinkedIn Outreach</h3>
+  <p>Personalized connection requests, messages, and follow-up sequences.</p>
+  <p><b>Deliverable:</b> Targeted outreach activity.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 03 / COLD EMAIL CAMPAIGNS
-
-**Problem:** Email campaigns lack personalization and consistent follow-up.
-
-**What I deliver:**
-- Prospect segmentation
-- Email copywriting
-- Campaign planning
-- Follow-up sequences
-- Reply and bounce monitoring
-
-**Business benefit:** Better campaign organization and performance visibility.
-
-**Measure:** Delivery rate, bounce rate and positive reply rate.
-
+  <h3>03. Cold Email Outreach</h3>
+  <p>Prospect research, email personalization, campaign preparation, and follow-ups.</p>
+  <p><b>Deliverable:</b> Structured email campaigns.</p>
 </td>
 <td width="50%" valign="top">
-
-### 04 / APPOINTMENT SETTING
-
-**Problem:** Interested prospects do not consistently become qualified meetings.
-
-**What I deliver:**
-- Lead qualification
-- Interest identification
-- Meeting coordination
-- Follow-up management
-- Meeting tracking
-
-**Business benefit:** More organized sales conversations.
-
-**Measure:** Qualified meetings and attendance rate.
-
+  <h3>04. Appointment Setting</h3>
+  <p>Qualify interested prospects and coordinate relevant sales meetings.</p>
+  <p><b>Deliverable:</b> Qualified meeting opportunities.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 05 / UPWORK BUSINESS DEVELOPMENT
-
-**Problem:** Your team lacks time to research projects and submit relevant proposals.
-
-**What I deliver:**
-- Job research
-- Project matching
-- Requirement analysis
-- Personalized proposals
-- Client follow-ups
-
-**Business benefit:** More focused bidding and less wasted effort.
-
-**Measure:** Relevant proposals, responses and interviews.
-
+  <h3>05. Upwork Bidding</h3>
+  <p>Find suitable projects, prepare personalized proposals, and manage follow-ups.</p>
+  <p><b>Deliverable:</b> Relevant proposal pipeline.</p>
 </td>
 <td width="50%" valign="top">
-
-### 06 / SALES PIPELINE MANAGEMENT
-
-**Problem:** Leads become inactive because the next action is unclear.
-
-**What I deliver:**
-- Pipeline organization
-- Lead-stage updates
-- Follow-up scheduling
-- Opportunity tracking
-- Activity reporting
-
-**Business benefit:** Better sales visibility and fewer missed follow-ups.
-
-**Measure:** Pipeline coverage and stage progression.
-
+  <h3>06. CRM Management</h3>
+  <p>Update prospect records, track conversations, and maintain pipeline visibility.</p>
+  <p><b>Deliverable:</b> Organized CRM records.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 07 / CRM MANAGEMENT
-
-**Problem:** Customer information is scattered across different platforms.
-
-**What I deliver:**
-- Contact management
-- Company records
-- Lead-status updates
-- Communication history
-- CRM reporting
-
-**Business benefit:** More organized customer information.
-
-**Measure:** Data completeness and update consistency.
-
+  <h3>07. Business Development</h3>
+  <p>Research opportunities, support partnerships, and develop outreach strategies.</p>
+  <p><b>Deliverable:</b> Structured BD activities.</p>
 </td>
 <td width="50%" valign="top">
-
-### 08 / LEAD QUALIFICATION
-
-**Problem:** Sales teams spend time on unsuitable prospects.
-
-**What I deliver:**
-- Company-fit assessment
-- Buyer-role identification
-- Need and interest research
-- Qualification criteria
-- Lead prioritization
-
-**Business benefit:** Better prospect prioritization.
-
-**Measure:** Qualified-lead rate and sales acceptance.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 09 / FOLLOW-UP MANAGEMENT
-
-**Problem:** Interested prospects go quiet when follow-ups are delayed.
-
-**What I deliver:**
-- Follow-up planning
-- Personalized messages
-- Pending-response tracking
-- Re-engagement
-- Next-action management
-
-**Business benefit:** More consistent communication.
-
-**Measure:** Follow-up completion and re-engagement.
-
-</td>
-<td width="50%" valign="top">
-
-### 10 / STAFF AUGMENTATION BD
-
-**Problem:** Staffing companies need to reach businesses with technical hiring needs.
-
-**What I deliver:**
-- Hiring-signal research
-- CTO and founder targeting
-- Technical requirement identification
-- Staffing outreach
-- Meeting generation
-
-**Business benefit:** More relevant staffing discussions.
-
-**Measure:** Relevant accounts and qualified staffing opportunities.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 11 / SALES PROCESS IMPROVEMENT
-
-**Problem:** Leads enter the sales process but do not progress consistently.
-
-**What I deliver:**
-- Process review
-- Bottleneck identification
-- Sales-stage organization
-- Follow-up improvements
-- Performance tracking
-
-**Business benefit:** A clearer sales journey.
-
-**Measure:** Stage conversion and response time.
-
-</td>
-<td width="50%" valign="top">
-
-### 12 / SALES AUTOMATION SUPPORT
-
-**Problem:** Repetitive tasks consume valuable sales time.
-
-**What I deliver:**
-- Workflow planning
-- Lead-data organization
-- CRM workflow support
-- Follow-up reminders
-- Reporting automation
-
-**Business benefit:** Potential time savings and more consistent operations.
-
-**Measure:** Hours saved and task completion.
-
+  <h3>08. Sales Process Support</h3>
+  <p>Improve prospect handling, follow-up routines, and reporting processes.</p>
+  <p><b>Deliverable:</b> Clearer sales operations.</p>
 </td>
 </tr>
 </table>
 
----
+<hr/>
 
-<a id="why-me"></a>
+<a id="workflow"></a>
+<h2>05 / HOW I WORK</h2>
 
-<div align="center">
+<p>A research-led process designed to keep sales activities focused and measurable.</p>
 
-<sub>04 / DIFFERENTIATION</sub>
-
-# WHY WORK WITH ME?
-
-### A Practical Partner for Your Business Development Process
-
-</div>
-
-| WHAT MATTERS | MY APPROACH |
-|:---|:---|
-| Understanding your business | I learn about your services and market first |
-| Finding the right buyers | I research relevant companies and decision-makers |
-| Better communication | I focus on personalized, buyer-relevant messages |
-| Consistent execution | I organize outreach and follow-up activities |
-| Clear visibility | I track activity, replies and opportunities |
-| Process improvement | I identify weak points and areas for improvement |
-
-### WHAT YOU CAN EXPECT
-
-- Research before outreach.
-- Business-focused communication.
-- Organized prospect data.
-- Consistent follow-up management.
-- Clear activity reporting.
-- A focus on measurable business objectives.
-
----
-
-<a id="sales-funnel"></a>
-
-<div align="center">
-
-<sub>05 / SALES STRATEGY</sub>
-
-# THE B2B SALES FUNNEL
-
-**From market understanding to qualified business opportunities.**
-
-</div>
-
-```mermaid
-flowchart TD
-    A["BUSINESS UNDERSTANDING"] --> B["IDEAL CUSTOMER PROFILE"]
-    B --> C["TARGET ACCOUNT RESEARCH"]
-    C --> D["DECISION-MAKER IDENTIFICATION"]
-    D --> E["PERSONALIZED OUTREACH"]
-    E --> F["FOLLOW-UP & ENGAGEMENT"]
-    F --> G["LEAD QUALIFICATION"]
-    G --> H["QUALIFIED MEETINGS"]
-    H --> I["SALES OPPORTUNITIES"]
-    I --> J["PROPOSAL & NEGOTIATION"]
-    J --> K["CLIENT CONVERSION"]
-    K --> L["RELATIONSHIP DEVELOPMENT"]
-```
-
-| FUNNEL STAGE | OBJECTIVE |
-|:---|:---|
-| Awareness | Identify potential markets |
-| Research | Understand companies and buyers |
-| Outreach | Start relevant conversations |
-| Engagement | Build buyer interest |
-| Qualification | Evaluate business fit |
-| Meetings | Discuss potential requirements |
-| Opportunities | Move suitable prospects forward |
-| Conversion | Support the sales process |
-
----
-
-<a id="personas"></a>
-
-<div align="center">
-
-<sub>06 / BUYER INTELLIGENCE</sub>
-
-# BUYER PERSONAS
-
-**Understanding the people behind business decisions.**
-
-</div>
-
-<table>
+<table width="100%" border="1" cellpadding="9" cellspacing="0">
 <tr>
-<th>BUYER</th>
-<th>BUSINESS PRIORITY</th>
-<th>RELEVANT DISCUSSION</th>
+<td width="25%" align="center">
+  <h3>01</h3>
+  <b>Understand</b>
+  <p>Business goals</p>
+</td>
+<td width="25%" align="center">
+  <h3>02</h3>
+  <b>Define</b>
+  <p>Ideal customer</p>
+</td>
+<td width="25%" align="center">
+  <h3>03</h3>
+  <b>Research</b>
+  <p>Target accounts</p>
+</td>
+<td width="25%" align="center">
+  <h3>04</h3>
+  <b>Identify</b>
+  <p>Decision-makers</p>
+</td>
 </tr>
 <tr>
-<td>CEO</td>
-<td>Growth and revenue</td>
-<td>Business opportunities</td>
-</tr>
-<tr>
-<td>Founder</td>
-<td>Market access</td>
-<td>Customer acquisition</td>
-</tr>
-<tr>
-<td>CTO</td>
-<td>Technical capacity</td>
-<td>Developers and staffing</td>
-</tr>
-<tr>
-<td>COO</td>
-<td>Operational efficiency</td>
-<td>Process improvement</td>
-</tr>
-<tr>
-<td>Sales Director</td>
-<td>Pipeline performance</td>
-<td>Lead generation</td>
-</tr>
-<tr>
-<td>HR Manager</td>
-<td>Hiring requirements</td>
-<td>Technical talent</td>
-</tr>
-<tr>
-<td>Head of Growth</td>
-<td>Market expansion</td>
-<td>Prospecting strategy</td>
+<td align="center">
+  <h3>05</h3>
+  <b>Personalize</b>
+  <p>Outreach messages</p>
+</td>
+<td align="center">
+  <h3>06</h3>
+  <b>Execute</b>
+  <p>Outreach campaigns</p>
+</td>
+<td align="center">
+  <h3>07</h3>
+  <b>Follow Up</b>
+  <p>Manage responses</p>
+</td>
+<td align="center">
+  <h3>08</h3>
+  <b>Report</b>
+  <p>Track progress</p>
+</td>
 </tr>
 </table>
 
----
+<hr/>
 
-<a id="business-impact"></a>
+<h2>06 / WHAT MAKES MY APPROACH DIFFERENT</h2>
 
-<div align="center">
-
-<sub>07 / BUSINESS PERFORMANCE</sub>
-
-# BUSINESS IMPACT & PERFORMANCE
-
-### Measure What Actually Moves the Business.
-
-</div>
-
-I believe business development should be measured through meaningful performance indicators rather than unsupported promises.
-
-<table>
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
 <tr>
-<th>AREA</th>
-<th>METRIC</th>
-<th>BUSINESS BENEFIT</th>
-</tr>
-<tr>
-<td>Lead Generation</td>
-<td>Qualified lead growth</td>
-<td>Better prospect quality</td>
-</tr>
-<tr>
-<td>Targeting</td>
-<td>ICP-fit percentage</td>
-<td>Focused prospecting</td>
-</tr>
-<tr>
-<td>LinkedIn</td>
-<td>Positive reply rate</td>
-<td>Relevant engagement</td>
-</tr>
-<tr>
-<td>Cold Email</td>
-<td>Response rate</td>
-<td>Campaign performance</td>
-</tr>
-<tr>
-<td>Appointment Setting</td>
-<td>Qualified meetings</td>
-<td>Sales conversations</td>
-</tr>
-<tr>
-<td>Qualification</td>
-<td>Lead-to-opportunity rate</td>
-<td>Better prioritization</td>
-</tr>
-<tr>
-<td>Follow-ups</td>
-<td>Completion rate</td>
-<td>Communication consistency</td>
-</tr>
-<tr>
-<td>Pipeline</td>
-<td>Stage conversion</td>
-<td>Sales visibility</td>
-</tr>
-<tr>
-<td>Automation</td>
-<td>Hours saved</td>
-<td>Operational efficiency</td>
+<td width="50%" valign="top">
+  <h3>Typical Outreach</h3>
+  <p>✕ Large lists without proper research</p>
+  <p>✕ Generic messages</p>
+  <p>✕ Unstructured follow-ups</p>
+  <p>✕ Limited pipeline visibility</p>
+</td>
+<td width="50%" valign="top">
+  <h3>My Approach</h3>
+  <p>✓ ICP-based prospect research</p>
+  <p>✓ Personalized communication</p>
+  <p>✓ Planned follow-up process</p>
+  <p>✓ Organized CRM and reporting</p>
+</td>
 </tr>
 </table>
 
-### HOW TO CALCULATE BUSINESS IMPROVEMENT
-
-For a metric with a verified baseline:
-
-`Improvement % = ((New Result - Previous Result) / Previous Result) × 100`
-
-**Example: Qualified meetings**
-
-| Before | After | Improvement |
-|:---:|:---:|:---:|
-| 10 | 15 | +50% |
-
-This is an illustrative calculation, not a claim of a client result.
-
-### SERVICE-LEVEL BUSINESS BENEFITS
-
-| SERVICE | BENEFIT TO MEASURE |
-|:---|:---|
-| Lead Generation | Increase in relevant prospects |
-| LinkedIn Outreach | Improvement in positive replies |
-| Cold Email | Improvement in qualified responses |
-| Appointment Setting | Increase in qualified meetings |
-| CRM Management | Improvement in data completeness |
-| Follow-up Management | Improvement in follow-up completion |
-| Sales Process | Improvement in opportunity conversion |
-| Automation | Reduction in repetitive work time |
-
-Actual percentage results depend on the business, starting baseline, market, offer and campaign execution. I do not present estimated percentages as guaranteed outcomes.
-
----
-
-<a id="process"></a>
-
-<div align="center">
-
-<sub>08 / EXECUTION FRAMEWORK</sub>
-
-# MY WORKING PROCESS
-
-**A structured approach from discovery to continuous improvement.**
-
-</div>
-
-```mermaid
-flowchart LR
-    A["01 DISCOVER"] --> B["02 RESEARCH"]
-    B --> C["03 PLAN"]
-    C --> D["04 EXECUTE"]
-    D --> E["05 FOLLOW UP"]
-    E --> F["06 MEASURE"]
-    F --> G["07 IMPROVE"]
-    G --> D
-```
-
-### 01 — DISCOVERY
-
-Understand your business, services, market and current sales challenges.
-
-### 02 — RESEARCH
-
-Define the ideal customer profile and identify relevant accounts.
-
-### 03 — STRATEGY
-
-Select appropriate outreach channels and develop messaging.
-
-### 04 — EXECUTION
-
-Manage prospecting, LinkedIn outreach, email campaigns and follow-ups.
-
-### 05 — QUALIFICATION
-
-Evaluate responses and identify suitable business opportunities.
-
-### 06 — REPORTING
-
-Track outreach activity, replies, meetings and pipeline progress.
-
-### 07 — OPTIMIZATION
-
-Review performance and improve targeting, communication and execution.
-
----
-
-<a id="real-world-examples"></a>
-
-<div align="center">
-
-<sub>09 / PRACTICAL BUSINESS APPLICATIONS</sub>
-
-# REAL-WORLD SALES EXAMPLES
-
-</div>
-
-<details>
-<summary><b>SCENARIO 01 — SOFTWARE DEVELOPMENT COMPANY</b></summary>
-
-**The challenge**
-
-A software development company has delivery capacity but struggles to reach international clients.
-
-**The approach**
-
-1. Define its services and ideal customer profile.
-2. Identify businesses likely to need software development.
-3. Research founders and technology decision-makers.
-4. Prepare relevant outreach.
-5. Track replies and meeting opportunities.
-
-**Intended business value:** More relevant conversations around software development services.
-
-</details>
-
-<details>
-<summary><b>SCENARIO 02 — B2B SAAS COMPANY</b></summary>
-
-**The challenge**
-
-Potential buyers do not clearly understand the business value of a SaaS product.
-
-**The approach**
-
-1. Understand the product and its use cases.
-2. Identify the business problem it solves.
-3. Research relevant buyers.
-4. Prepare buyer-focused communication.
-5. Qualify interested prospects.
-
-**Intended business value:** Better alignment between product value and buyer needs.
-
-</details>
-
-<details>
-<summary><b>SCENARIO 03 — STAFF AUGMENTATION COMPANY</b></summary>
-
-**The challenge**
-
-A staffing company needs to reach businesses with technical hiring requirements.
-
-**The approach**
-
-1. Research hiring signals.
-2. Identify CTOs, founders and hiring managers.
-3. Match technical capabilities with business requirements.
-4. Start relevant conversations.
-5. Track staffing opportunities.
-
-**Intended business value:** More focused staffing-related discussions.
-
-</details>
-
-<details>
-<summary><b>SCENARIO 04 — STARTUP ENTERING A NEW MARKET</b></summary>
-
-**The challenge**
-
-A startup wants to understand its potential buyers before investing heavily in outreach.
-
-**The approach**
-
-1. Research market segments.
-2. Define buyer personas.
-3. Build a relevant account list.
-4. Test messaging.
-5. Review prospect responses and feedback.
-
-**Intended business value:** Better market understanding and more informed sales decisions.
-
-</details>
-
-<sub>These are illustrative business scenarios showing my approach, not fabricated client case studies or verified revenue claims.</sub>
-
----
+<hr/>
 
 <a id="tools"></a>
+<h2>07 / TOOLS & TECHNOLOGY</h2>
 
-<div align="center">
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+<tr>
+<td valign="top">
+  <h3>Prospecting & Research</h3>
+  <p>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/Apollo-202020?style=flat-square" />
+    <img src="https://img.shields.io/badge/Crunchbase-0288D1?style=flat-square" />
+    <img src="https://img.shields.io/badge/Clay-6C4CF1?style=flat-square" />
+  </p>
+</td>
+<td valign="top">
+  <h3>CRM & Pipeline</h3>
+  <p>
+    <img src="https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white" />
+    <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" />
+    <img src="https://img.shields.io/badge/Pipedrive-1A1A1A?style=flat-square" />
+    <img src="https://img.shields.io/badge/Zoho-CC0000?style=flat-square" />
+  </p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+  <h3>Email Outreach</h3>
+  <p>
+    <img src="https://img.shields.io/badge/Instantly-111111?style=flat-square" />
+    <img src="https://img.shields.io/badge/Smartlead-5B4BDB?style=flat-square" />
+    <img src="https://img.shields.io/badge/Lemlist-FF6B35?style=flat-square" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  </p>
+</td>
+<td valign="top">
+  <h3>Automation & Productivity</h3>
+  <p>
+    <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+    <img src="https://img.shields.io/badge/Make-6D4AFF?style=flat-square" />
+    <img src="https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white" />
+    <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
+  </p>
+</td>
+</tr>
+</table>
 
-<sub>10 / TECHNOLOGY ECOSYSTEM</sub>
+<p><sub>Tools shown represent platforms relevant to my sales and automation workflow; listing a tool does not imply advanced proficiency in every platform.</sub></p>
 
-# TOOLS & TECHNOLOGY
+<hr/>
 
-### The Tools Behind a Structured Sales Process
-
-</div>
-
-### RESEARCH & PROSPECTING
+<h2>08 / AUTOMATION-ASSISTED SALES</h2>
 
 <p>
-<img src="https://img.shields.io/badge/LinkedIn_Sales_Navigator-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apollo-6B4EFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Clay-111111?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Crunchbase-0288D1?style=for-the-badge"/>
+I am interested in using automation to reduce repetitive sales tasks while keeping research, personalization, and decision-making human-led.
 </p>
 
-### CRM & PIPELINE MANAGEMENT
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+<tr>
+<td align="center">
+  <b>Prospect Research</b>
+</td>
+<td align="center">→</td>
+<td align="center">
+  <b>Data Organization</b>
+</td>
+<td align="center">→</td>
+<td align="center">
+  <b>Follow-up Tracking</b>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="5">
+  <b>CRM Updates & Activity Reporting</b>
+</td>
+</tr>
+</table>
 
-<p>
-<img src="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pipedrive-25292C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Zoho_CRM-E42527?style=for-the-badge"/>
-</p>
+<hr/>
 
-### EMAIL & OUTREACH
+<a id="projects"></a>
+<h2>09 / PORTFOLIO PROJECTS</h2>
 
-<p>
-<img src="https://img.shields.io/badge/Instantly-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Smartlead-5C48E8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Lemlist-FF6B35?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-</p>
+<p>Examples of practical systems and workflow concepts relevant to B2B sales operations.</p>
 
-### AUTOMATION & PRODUCTIVITY
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+<tr>
+<td width="50%" valign="top">
+  <h3>01. B2B Lead Pipeline</h3>
+  <p>A structured prospecting workflow for organizing target accounts, contacts, and lead status.</p>
+  <p><b>Focus:</b> Research, qualification, pipeline organization.</p>
+</td>
+<td width="50%" valign="top">
+  <h3>02. Outreach Workflow</h3>
+  <p>A workflow concept for managing personalized outreach and follow-up activities.</p>
+  <p><b>Focus:</b> Messaging, follow-ups, tracking.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3>03. CRM Tracking System</h3>
+  <p>A practical approach to keeping prospect records and sales activities organized.</p>
+  <p><b>Focus:</b> CRM, activity visibility, reporting.</p>
+</td>
+<td width="50%" valign="top">
+  <h3>04. Sales Automation Concept</h3>
+  <p>An automation concept for reducing repetitive data handling and routine updates.</p>
+  <p><b>Focus:</b> Workflow design, automation, efficiency.</p>
+</td>
+</tr>
+</table>
 
-<p>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Make-6D3BEA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white"/>
-<img src="https://img.shields.io/badge/Notion-111111?style=for-the-badge&logo=notion&logoColor=white"/>
-</p>
+<p><sub>These are portfolio concepts, not claims of completed client case studies or verified client results.</sub></p>
 
-### TECHNOLOGY ICON STRIP
+<hr/>
 
-<div align="center">
+<h2>10 / ENGAGEMENT OPTIONS</h2>
 
-<img src="https://skillicons.dev/icons?i=linkedin,notion,gmail,google,github&perline=5" />
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+<tr>
+<td width="33%" valign="top" align="center">
+  <h3>Paid Pilot</h3>
+  <p><b>2–4 Weeks</b></p>
+  <p>Start with a focused scope, defined targets, and clear reporting.</p>
+</td>
+<td width="33%" valign="top" align="center">
+  <h3>Monthly Support</h3>
+  <p><b>Ongoing</b></p>
+  <p>Consistent prospecting, outreach, and pipeline support.</p>
+</td>
+<td width="33%" valign="top" align="center">
+  <h3>Dedicated BD</h3>
+  <p><b>Long Term</b></p>
+  <p>Regular business development support aligned with your team.</p>
+</td>
+</tr>
+</table>
 
-</div>
+<hr/>
 
----
+<h2>11 / WHAT I NEED TO GET STARTED</h2>
 
-<div align="center">
+<table width="100%" border="0" cellpadding="7" cellspacing="0">
+<tr><td>✓</td><td>Your service or product details</td></tr>
+<tr><td>✓</td><td>Your ideal customer profile</td></tr>
+<tr><td>✓</td><td>Target industries and countries</td></tr>
+<tr><td>✓</td><td>Your current sales process</td></tr>
+<tr><td>✓</td><td>Project goals and expected deliverables</td></tr>
+</table>
 
-<sub>11 / SALES AUTOMATION</sub>
-
-# SMARTER SALES OPERATIONS
-
-**Automation should reduce repetitive work while keeping business judgment and personalization human.**
-
-</div>
-
-```mermaid
-flowchart LR
-    A["LEAD SOURCE"] --> B["DATA COLLECTION"]
-    B --> C["RESEARCH"]
-    C --> D["CRM"]
-    D --> E["FOLLOW-UP REMINDER"]
-    E --> F["SALES TEAM"]
-    F --> G["REPORTING"]
-```
-
-### WORKFLOW OPPORTUNITIES
-
-| Workflow | Potential application |
-|:---|:---|
-| Lead collection | Organize incoming prospect data |
-| Data enrichment | Structure company information |
-| CRM updates | Maintain lead records |
-| Follow-up reminders | Track next actions |
-| Email monitoring | Organize replies and campaign events |
-| Reporting | Prepare activity summaries |
-| Lead routing | Assign inquiries to relevant teams |
-| Notifications | Alert teams about important activity |
-
-**Automation tools:** n8n · Make · Zapier · CRM integrations.
-
----
-
-<div align="center">
-
-<sub>12 / PRACTICAL PROJECTS</sub>
-
-# SELECTED PROJECT WORK
-
-</div>
-
-### 01 — PERSONAL SALES PORTFOLIO WEBSITE
-
-A professional website designed to present business development services, explain business value and provide a channel for client inquiries.
-
-### 02 — LEAD INQUIRY MANAGEMENT SYSTEM
-
-A system concept designed to capture business requirements and organize incoming inquiries.
-
-### 03 — RULE-BASED SALES CHAT ASSISTANT
-
-A website assistant designed to guide visitors through service-related questions and collect inquiry information.
-
-### 04 — SALES CALCULATOR & ADMIN DASHBOARD
-
-A business support tool for calculations, inquiry management and organized sales operations.
-
-<sub>These are practical portfolio project descriptions, not claims of external client deployments or independently verified client results.</sub>
-
----
-
-<div align="center">
-
-<sub>13 / PROFESSIONAL CAPABILITIES</sub>
-
-# CORE EXPERTISE
-
-</div>
-
-| BUSINESS DEVELOPMENT | SALES EXECUTION |
-|:---|:---|
-| B2B Lead Generation | LinkedIn Outreach |
-| ICP Development | Cold Email Campaigns |
-| Market Research | Appointment Setting |
-| Account Research | Lead Qualification |
-| Buyer Personas | Follow-up Management |
-| Staff Augmentation BD | Upwork Proposals |
-| Sales Strategy | CRM Management |
-| Process Improvement | Pipeline Reporting |
-
----
+<hr/>
 
 <a id="contact"></a>
+<h2>12 / LET'S BUILD YOUR NEXT SALES PIPELINE</h2>
+
+<table width="100%" border="0" cellpadding="14" cellspacing="0">
+<tr>
+<td bgcolor="#102D46" align="center">
+  <h2>Need Better B2B Sales Support?</h2>
+  <p>Let's discuss your target market, sales challenges, and business development goals.</p>
+  <p>
+    <a href="https://www.linkedin.com/in/shahidmehmood-sales/">
+      <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+  </p>
+  <p>
+    <a href="mailto:shahidmehmoodsales@gmail.com">
+      <img src="https://img.shields.io/badge/SEND%20AN%20EMAIL-087E8B?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+  </p>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:020617,45:0C3270,100:020617&text=LET'S%20BUILD%20BETTER%20SALES&fontSize=33&fontColor=FFFFFF&fontAlignY=45&desc=Your%20next%20business%20opportunity%20starts%20with%20a%20conversation&descSize=14&descAlignY=68"/>
-
-# LET'S DISCUSS YOUR SALES GOALS
-
-**Your business may not need more messages. It may need a better understanding of its buyers, a stronger outreach approach and a consistent sales process.**
-
-If you need support with B2B lead generation, LinkedIn outreach, cold email, appointment setting, Upwork business development or staff augmentation, let's discuss your requirements.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/shahidmehmood-sales/">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/shahidmehmoodsales">
-<img src="https://img.shields.io/badge/EXPLORE_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-### SHAHID MEHMOOD
-
-**HEAD OF SALES | BUSINESS DEVELOPMENT | B2B SALES DEVELOPMENT**
-
-*Understand the problem. Reach the right buyers. Build a better sales process.*
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:020617,35:0B3474,70:123E78,100:020617&section=footer"/>
-
-</div>
-
----
-
-<div align="center">
-
-<sub>PROFESSIONAL PORTFOLIO · B2B SALES · BUSINESS DEVELOPMENT · LEAD GENERATION</sub>
-
+  <img width="830" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:071426,50:12365A,100:087E8B" />
+  <p><b>SH AHID MEHMOOD</b> · B2B Sales · Business Development · Lead Generation</p>
+  <sub>Research with purpose. Communicate with relevance. Build with consistency.</sub>
 </div>
